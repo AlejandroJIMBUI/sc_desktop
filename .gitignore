@@ -1,0 +1,10 @@
+.venv/
+.idea/
+
+dist/
+build/
+
+__pycache__/
+
+SoundCloud Desktop Compiler.iss
+SoundCloud Desktop.spec
